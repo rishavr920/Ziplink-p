@@ -1,0 +1,36 @@
+[tool.poetry]
+name = "ziplink-backend"
+version = "1.0.0"
+description = "High-performance Distributed URL Shortener"
+authors = ["Rishav Raj"]
+
+[tool.poetry.dependencies]
+python = ">=3.11,<3.14"
+fastapi = "^0.109.0"
+uvicorn = {extras = ["standard"], version = "^0.27.0"}
+beanie = "^2.1.0"
+redis = "^5.0.1"
+pydantic-settings = "^2.1.0"
+bcrypt = "^4.1.2"
+qrcode = {extras = ["pil"], version = "^7.4.2"}
+loguru = "^0.7.2"
+motor = "^3.6.0"
+beautifulsoup4 = "^4.12.3"
+sentence-transformers = "^2.6.1"
+chromadb = "^0.4.24"
+lxml = "^5.1.0"
+numpy = "<2.0.0"
+httpx = "^0.26.0"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.0.0"
+pytest-asyncio = "^0.23.5"
+ruff = "^0.2.1"
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+
